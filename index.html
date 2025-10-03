@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Dating — Find Love Today</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body, html {
+      height:100%; width:100%;
+      font-family: 'Poppins', sans-serif;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* Video Background */
+    .video-bg {
+      position: fixed;
+      top:0; left:0;
+      width:100%; height:100%;
+      object-fit: cover;
+      z-index:-2;
+      filter: brightness(60%) blur(1px);
+    }
+
+    /* Overlay gradient */
+    .overlay {
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: rgba(0,0,0,0.45);
+      z-index:-1;
+    }
+
+    /* Hero Section */
+    .hero {
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      animation: fadeIn 2s ease;
+    }
+
+    .hero h1 {
+      font-size:3.5rem;
+      margin-bottom:15px;
+      background: linear-gradient(90deg, #ff4e80, #ff9a8b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    .hero p {
+      font-size:1.2rem;
+      margin-bottom:40px;
+      max-width:700px;
+      line-height:1.6;
+    }
+
+    /* Buttons */
+    .btn {
+      display:inline-block;
+      margin:10px;
+      padding:15px 40px;
+      border-radius:50px;
+      font-size:1.2rem;
+      font-weight:600;
+      text-decoration:none;
+      color:white;
+      background: linear-gradient(135deg,#ff4e80,#ff9a8b);
+      box-shadow:0 0 20px rgba(255,78,128,0.6);
+      transition:all 0.3s ease;
+    }
+    .btn:hover {
+      transform: scale(1.1) translateY(-3px);
+      box-shadow:0 0 35px rgba(255,78,128,0.9);
+    }
+
+    /* Features Section */
+    .features {
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:50px 20px;
+      background:rgba(0,0,0,0.7);
+      text-align:center;
+    }
+    .feature-box {
+      padding:20px;
+      border-radius:15px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(5px);
+      box-shadow:0 0 15px rgba(0,0,0,0.4);
+      transition:transform 0.3s ease;
+    }
+    .feature-box:hover {
+      transform: translateY(-8px);
+    }
+    .feature-box h3 {
+      margin-bottom:10px;
+      font-size:1.5rem;
+      color:#ff9a8b;
+    }
+    .feature-box p {
+      font-size:1rem;
+      color:#ddd;
+    }
+
+    /* Footer */
+    footer {
+      text-align:center;
+      padding:20px;
+      background:rgba(0,0,0,0.85);
+      font-size:0.9rem;
+      color:#ccc;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity:0; transform:translateY(50px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+
+    /* Mobile */
+    @media(max-width:768px){
+      .hero h1{font-size:2.2rem;}
+      .hero p{font-size:1rem;}
+      .btn{font-size:1rem; padding:12px 25px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="yourvideo.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Find Your Match Today ❤️</h1>
+    <p>Join Secret Dating and meet thousands of real singles ready to connect with you. Safe, fun & exciting!</p>
+    <a class="btn" href="https://affizer.g2afse.com/click?pid=7978&offer_id=1704" target="_blank">💖 Start Dating</a>
+    <a class="btn" href="https://heylink.me/SecretdatingPY/" target="_blank">🔗 Explore More</a>
+  </div>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="feature-box">
+      <h3>🔥 Real People</h3>
+      <p>Meet genuine singles from your area looking for meaningful connections.</p>
+    </div>
+    <div class="feature-box">
+      <h3>⚡ Quick Match</h3>
+      <p>Our smart algorithm connects you instantly with the right partner.</p>
+    </div>
+    <div class="feature-box">
+      <h3>🔒 Safe & Private</h3>
+      <p>Your privacy is our priority. Chat securely and with confidence.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Secret Dating | All Rights Reserved
+  </footer>
+
+</body>
+</html>
